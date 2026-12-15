@@ -64,6 +64,14 @@ namespace ShopNest.API.Data
                 entity.Property(p => p.Amount).HasPrecision(12, 2);
                 entity.Property(p => p.Status).HasConversion<string>();
             });
+
+            modelBuilder.Entity<OrderItem>()
+                .HasOne(oi => oi.Product)
+                .WithMany()
+                .HasForeignKey(oi => oi.ProductId)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            SeedData.Seed(modelBuilder);
         }
     }
 }

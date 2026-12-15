@@ -44,6 +44,26 @@ namespace ShopNest.API.Migrations
                         .HasDatabaseName("ix_carts_user_id");
 
                     b.ToTable("carts", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("40000000-0000-0000-0000-000000000001"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            UserId = new Guid("a0000000-0000-0000-0000-000000000002")
+                        },
+                        new
+                        {
+                            Id = new Guid("40000000-0000-0000-0000-000000000002"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            UserId = new Guid("a0000000-0000-0000-0000-000000000003")
+                        },
+                        new
+                        {
+                            Id = new Guid("40000000-0000-0000-0000-000000000003"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            UserId = new Guid("a0000000-0000-0000-0000-000000000004")
+                        });
                 });
 
             modelBuilder.Entity("ShopNest.API.Models.Domain.CartItem", b =>
@@ -107,6 +127,29 @@ namespace ShopNest.API.Migrations
                         .HasDatabaseName("ix_categories_slug");
 
                     b.ToTable("categories", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("10000000-0000-0000-0000-000000000001"),
+                            Description = "Latest smartphones",
+                            Name = "Phones",
+                            Slug = "phones"
+                        },
+                        new
+                        {
+                            Id = new Guid("10000000-0000-0000-0000-000000000002"),
+                            Description = "Laptops for study and work",
+                            Name = "Laptops",
+                            Slug = "laptops"
+                        },
+                        new
+                        {
+                            Id = new Guid("10000000-0000-0000-0000-000000000003"),
+                            Description = "Headphones, chargers, and keyboards",
+                            Name = "Accessories",
+                            Slug = "accessories"
+                        });
                 });
 
             modelBuilder.Entity("ShopNest.API.Models.Domain.Order", b =>
@@ -288,6 +331,232 @@ namespace ShopNest.API.Migrations
                         .HasDatabaseName("ix_products_slug");
 
                     b.ToTable("products", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000001"),
+                            Brand = "Samsung",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000001"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "AMOLED 120Hz smartphone with a 50MP camera and 5000mAh battery.",
+                            IsActive = true,
+                            Name = "Galaxy Nova 12",
+                            Price = 12990000m,
+                            Slug = "galaxy-nova-12",
+                            Stock = 25,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000002"),
+                            Brand = "Lenovo",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000002"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Slim laptop for IT students with 16GB RAM and a 512GB SSD.",
+                            IsActive = true,
+                            Name = "ThinkBook Pro 14",
+                            Price = 18990000m,
+                            Slug = "thinkbook-pro-14",
+                            Stock = 9,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000003"),
+                            Brand = "Apple",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000001"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Premium smartphone with a fast chip, strong camera, and rich ecosystem.",
+                            IsActive = true,
+                            Name = "iPhone Air 15",
+                            Price = 21990000m,
+                            Slug = "iphone-air-15",
+                            Stock = 12,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000004"),
+                            Brand = "Google",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000001"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "AI-first Android phone with clean software and dependable night photos.",
+                            IsActive = true,
+                            Name = "Pixel Vision 8",
+                            Price = 16990000m,
+                            Slug = "pixel-vision-8",
+                            Stock = 18,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000005"),
+                            Brand = "Xiaomi",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000001"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Value smartphone with fast charging, large display, and smooth performance.",
+                            IsActive = true,
+                            Name = "Xiaomi Redmi Turbo",
+                            Price = 7490000m,
+                            Slug = "xiaomi-redmi-turbo",
+                            Stock = 34,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000006"),
+                            Brand = "Oppo",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000001"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Slim phone focused on portrait photography and long battery life.",
+                            IsActive = true,
+                            Name = "Oppo Reno Glow",
+                            Price = 8990000m,
+                            Slug = "oppo-reno-glow",
+                            Stock = 21,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000007"),
+                            Brand = "Asus",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000002"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Creator laptop with a sharp display and stable performance.",
+                            IsActive = true,
+                            Name = "ZenBook Studio 15",
+                            Price = 24990000m,
+                            Slug = "zenbook-studio-15",
+                            Stock = 7,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000008"),
+                            Brand = "Apple",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000002"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Lightweight laptop with all-day battery life and a quiet fanless design.",
+                            IsActive = true,
+                            Name = "MacBook Air M3 13",
+                            Price = 27990000m,
+                            Slug = "macbook-air-m3-13",
+                            Stock = 11,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000009"),
+                            Brand = "Dell",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000002"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Compact premium ultrabook with a bright display and strong build quality.",
+                            IsActive = true,
+                            Name = "Dell XPS 13 Plus",
+                            Price = 32990000m,
+                            Slug = "dell-xps-13-plus",
+                            Stock = 8,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000010"),
+                            Brand = "Asus",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000002"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Gaming laptop with high-refresh display, RGB keyboard, and RTX graphics.",
+                            IsActive = true,
+                            Name = "ROG Strix G16",
+                            Price = 38990000m,
+                            Slug = "rog-strix-g16",
+                            Stock = 5,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000011"),
+                            Brand = "SoundMax",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000003"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Bluetooth earbuds with noise reduction and a compact charging case.",
+                            IsActive = true,
+                            Name = "AirBuds Lite",
+                            Price = 990000m,
+                            Slug = "airbuds-lite",
+                            Stock = 48,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000012"),
+                            Brand = "KeyLab",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000003"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "TKL mechanical keyboard with hot-swap switches, white LED, and USB-C.",
+                            IsActive = true,
+                            Name = "MechKey K87",
+                            Price = 1590000m,
+                            Slug = "mechkey-k87",
+                            Stock = 6,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000013"),
+                            Brand = "SoundMax",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000003"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Over-ear headphones with soft cushions and deep bass for focused work.",
+                            IsActive = true,
+                            Name = "Studio Headphones Pro",
+                            Price = 2490000m,
+                            Slug = "studio-headphones-pro",
+                            Stock = 19,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000014"),
+                            Brand = "LogiTech",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000003"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Wireless ergonomic mouse with silent clicks and adjustable DPI.",
+                            IsActive = true,
+                            Name = "Ergo Mouse M2",
+                            Price = 690000m,
+                            Slug = "ergo-mouse-m2",
+                            Stock = 42,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000015"),
+                            Brand = "Anker",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000003"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Compact fast charger for phones, tablets, and ultrabooks.",
+                            IsActive = true,
+                            Name = "USB-C GaN Charger 65W",
+                            Price = 890000m,
+                            Slug = "usb-c-gan-charger-65w",
+                            Stock = 30,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("20000000-0000-0000-0000-000000000016"),
+                            Brand = "AverMedia",
+                            CategoryId = new Guid("10000000-0000-0000-0000-000000000003"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Description = "Sharp webcam with autofocus and clear video calls for hybrid work.",
+                            IsActive = true,
+                            Name = "4K Webcam ClearView",
+                            Price = 1790000m,
+                            Slug = "4k-webcam-clearview",
+                            Stock = 14,
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        });
                 });
 
             modelBuilder.Entity("ShopNest.API.Models.Domain.ProductImage", b =>
@@ -317,6 +586,120 @@ namespace ShopNest.API.Migrations
                         .HasDatabaseName("ix_product_images_product_id");
 
                     b.ToTable("product_images", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000001"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000001"),
+                            Url = "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000002"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000002"),
+                            Url = "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000003"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000003"),
+                            Url = "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000004"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000004"),
+                            Url = "https://images.unsplash.com/photo-1611791484670-ce19b801d192?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000005"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000005"),
+                            Url = "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000006"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000006"),
+                            Url = "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000007"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000007"),
+                            Url = "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000008"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000008"),
+                            Url = "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000009"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000009"),
+                            Url = "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000010"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000010"),
+                            Url = "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000011"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000011"),
+                            Url = "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000012"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000012"),
+                            Url = "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000013"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000013"),
+                            Url = "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000014"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000014"),
+                            Url = "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000015"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000015"),
+                            Url = "https://images.unsplash.com/photo-1621972750749-0fbb1abb7736?auto=format&fit=crop&w=900&q=80"
+                        },
+                        new
+                        {
+                            Id = new Guid("30000000-0000-0000-0000-000000000016"),
+                            IsPrimary = true,
+                            ProductId = new Guid("20000000-0000-0000-0000-000000000016"),
+                            Url = "https://images.unsplash.com/photo-1587826080692-f439cd0b70da?auto=format&fit=crop&w=900&q=80"
+                        });
                 });
 
             modelBuilder.Entity("ShopNest.API.Models.Domain.User", b =>
@@ -367,6 +750,52 @@ namespace ShopNest.API.Migrations
                         .HasDatabaseName("ix_users_email");
 
                     b.ToTable("users", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("a0000000-0000-0000-0000-000000000001"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Email = "admin@shopnest.com",
+                            FullName = "ShopNest Admin",
+                            PasswordHash = "$2a$10$uyTL/8RNnr7F3M0JxUh7redmJnHQhLftCVUt3c5UaRSRgMheq8L9i",
+                            Phone = "0900000001",
+                            Role = "ADMIN",
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("a0000000-0000-0000-0000-000000000002"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Email = "linh@example.com",
+                            FullName = "Nguyen Khanh Linh",
+                            PasswordHash = "$2a$10$2N1qLS8LxHqxAeGHmY2pB.fUKAmgeDvNGRlC4B1zVlt2zxHm4JTFK",
+                            Phone = "0900000002",
+                            Role = "CUSTOMER",
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("a0000000-0000-0000-0000-000000000003"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Email = "minh@example.com",
+                            FullName = "Tran Duc Minh",
+                            PasswordHash = "$2a$10$2N1qLS8LxHqxAeGHmY2pB.fUKAmgeDvNGRlC4B1zVlt2zxHm4JTFK",
+                            Phone = "0900000003",
+                            Role = "CUSTOMER",
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        },
+                        new
+                        {
+                            Id = new Guid("a0000000-0000-0000-0000-000000000004"),
+                            CreatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc),
+                            Email = "an@example.com",
+                            FullName = "Le Bao An",
+                            PasswordHash = "$2a$10$2N1qLS8LxHqxAeGHmY2pB.fUKAmgeDvNGRlC4B1zVlt2zxHm4JTFK",
+                            Phone = "0900000004",
+                            Role = "CUSTOMER",
+                            UpdatedAt = new DateTime(2026, 12, 15, 0, 0, 0, 0, DateTimeKind.Utc)
+                        });
                 });
 
             modelBuilder.Entity("ShopNest.API.Models.Domain.Cart", b =>
@@ -426,7 +855,7 @@ namespace ShopNest.API.Migrations
                     b.HasOne("ShopNest.API.Models.Domain.Product", "Product")
                         .WithMany()
                         .HasForeignKey("ProductId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired()
                         .HasConstraintName("fk_order_items_products_product_id");
 
