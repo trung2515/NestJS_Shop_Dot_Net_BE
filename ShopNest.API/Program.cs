@@ -16,7 +16,10 @@ builder.Services.AddDbContext<ShopNestDbContext>(options =>
            .UseSnakeCaseNamingConvention());
 builder.Services.AddScoped<ICategoryRepository, SQLCategoryRepository>();
 builder.Services.AddScoped<IProductRepository, SQLProductRepository>();
-builder.Services.AddAutoMapper(typeof(AutoMapperProfiles));
+builder.Services.AddAutoMapper(config =>
+{
+    config.AddProfile<AutoMapperProfiles>();
+});
 
 builder.Services.AddCors(options =>
 {
