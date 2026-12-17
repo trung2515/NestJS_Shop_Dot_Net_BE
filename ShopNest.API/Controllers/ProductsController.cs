@@ -44,7 +44,7 @@ namespace ShopNest.API.Controllers
             var product = mapper.Map<Product>(request);
             product = await productRepository.CreateAsync(product);
             var dto = mapper.Map<ProductDto>(product);
-            return CreatedAtAction(nameof(GetById), new { id = dto.Id }, dto);   // 201
+            return CreatedAtAction(nameof(GetById), new { id = dto.Id }, dto);
         }
 
         [HttpPatch("{id:guid}")]
